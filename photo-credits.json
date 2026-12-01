@@ -82,5 +82,61 @@
     "license": "Public domain",
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "changes": "Wikimedia web-size version; cropped in page layout only"
+  },
+  {
+    "file": "assets/food-tapioca.jpg",
+    "title": "Tapioca de trancoso.jpg",
+    "author": "Byfreddygutierrez",
+    "source": "https://commons.wikimedia.org/wiki/File:Tapioca_de_trancoso.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/14/Tapioca_de_trancoso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "original_dimensions": [
+      5184,
+      3456
+    ],
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Wikimedia web-size version; cropped in page layout only"
+  },
+  {
+    "file": "assets/food-cuscuz.jpg",
+    "title": "Cuscuz nordestino.jpg",
+    "author": "André Koehne",
+    "source": "https://commons.wikimedia.org/wiki/File:Cuscuz_nordestino.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Cuscuz_nordestino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "original_dimensions": [
+      2992,
+      2992
+    ],
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Wikimedia web-size version; cropped in page layout only"
+  },
+  {
+    "file": "assets/food-carne-de-sol.jpg",
+    "title": "Carne de sol com pirão de leite (6167808918).jpg",
+    "author": "Marcelo Träsel",
+    "source": "https://commons.wikimedia.org/wiki/File:Carne_de_sol_com_pir%C3%A3o_de_leite_(6167808918).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/97/Carne_de_sol_com_pir%C3%A3o_de_leite_%286167808918%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "original_dimensions": [
+      5184,
+      3456
+    ],
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Wikimedia web-size version; cropped in page layout only"
+  },
+  {
+    "file": "assets/food-cocada.jpg",
+    "title": "Cocada queimada.jpg",
+    "author": "Márcia Cristina Machado",
+    "source": "https://commons.wikimedia.org/wiki/File:Cocada_queimada.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Cocada_queimada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "original_dimensions": [
+      4606,
+      3397
+    ],
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Wikimedia web-size version; cropped in page layout only"
   }
 ]
