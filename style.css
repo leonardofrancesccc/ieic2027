@@ -18,3 +18,5 @@ body{font-size:1rem}.eyebrow{font-size:.8rem;letter-spacing:.14em}.fine{font-siz
 
 /* Supplied conference logo, preserved in its original proportions. */
 .event-logo{display:block;flex-shrink:0;line-height:0;letter-spacing:normal}.event-logo img{display:block;width:190px;height:auto;max-width:100%;mix-blend-mode:multiply}.header-top{min-height:140px;padding:8px 0}.header-top .event-logo img{width:190px}footer .event-logo img{width:210px}@media(max-width:850px){.header-top{min-height:112px;padding:8px 0}.header-top .event-logo img{width:148px}}@media(max-width:600px){.header-top{min-height:100px}.header-top .event-logo img{width:130px}footer .event-logo img{width:180px}}
+
+.event-menu.current-section>summary{font-weight:700;text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px}.event-menu>div{min-width:230px}.site-header nav{column-gap:8px}.site-header .discover-link{margin-left:auto}@media(max-width:850px){.site-header .discover-link{margin-left:0}.event-menu>div{min-width:0}.site-header nav{column-gap:0}}
