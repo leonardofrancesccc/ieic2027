@@ -14,3 +14,5 @@
 .photo-leonardo .team-photo{object-position:50% 0%}
 .photo-isabel .team-photo{object-position:50% 0%}
 @media(max-width:600px){.team-photo-frame{width:112px;height:112px;margin-bottom:18px}}
+
+.photo-fernando .team-photo{object-position:75% 35%;transform:scale(1.2);transform-origin:66% 35%}
