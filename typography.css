@@ -1,0 +1,21 @@
+
+/* Shared typography and reading alignment. */
+:root{--site-font:Arial,Helvetica,sans-serif}
+body{font-family:var(--site-font);font-weight:400;text-align:justify;text-justify:inter-word;hyphens:auto}
+body :is(h1,h2,h3,h4,p,li,span,strong,b,em,small,summary,a,button,blockquote,cite,figcaption,caption,th,td){font-family:var(--site-font)}
+h1,h2,h3,h4{font-weight:400;letter-spacing:-.035em;line-height:1.18;text-align:justify;text-align-last:left;hyphens:none}
+body :is(p,li,blockquote,figcaption,caption,td){text-align:justify;text-align-last:left}
+body :is(p,li,td) :is(strong,b){font-weight:400}
+.body-copy p,.body-copy p+p{font-size:1rem;font-weight:400;color:var(--ink);line-height:1.75}
+.body-copy h3{font-size:1.65rem;margin:30px 0 16px}
+main :is(.page-lead,.team-affiliation,.speaker-affiliation,.muted){font-weight:400}
+main :is(.eyebrow,.place-tag){font-weight:400;text-align:left;hyphens:none}
+.site-header nav,.site-header summary,.button,.text-link,.researcher-links,.guide-links,.page-tabs,footer>a,.ribbon,.photo-caption,.photo-note,.hero-details,.edition-cities,.speaker-topics,.emergency-grid{text-align:left;hyphens:none}
+.site-header nav a,.site-header nav summary{font-weight:400}
+.site-header nav a[aria-current="page"],.event-menu.current-section>summary{font-weight:400}
+.header-date{text-align:justify;text-align-last:left;font-weight:400}
+.header-top{min-height:194px;padding:12px 0}
+.header-top .event-logo img{width:260px}
+.science{display:block}.science>div{max-width:1100px;margin:0 auto}.science .muted{max-width:none}.science .topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:45px}.science .topics>div{min-width:0}
+@media(max-width:850px){.header-top{min-height:156px}.header-top .event-logo img{width:205px}}
+@media(max-width:600px){.header-top{min-height:142px}.header-top .event-logo img{width:185px}.science .topics{grid-template-columns:1fr}h1{font-size:clamp(38px,10vw,54px)}.body-copy h3{font-size:1.45rem}.photo-note{font-size:36px}}
