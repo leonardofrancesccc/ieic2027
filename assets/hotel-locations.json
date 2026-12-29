@@ -1,0 +1,61 @@
+{
+  "checked": "2026-12-29",
+  "venue": {
+    "name": "Centro de Convenções Poeta Ronaldo Cunha Lima",
+    "lat": -7.18808,
+    "lon": -34.80522,
+    "source": "https://cecon.pb.gov.br/"
+  },
+  "hotels": [
+    {
+      "id": 1,
+      "name": "Tauá Resort & Convention João Pessoa",
+      "lat": -7.2023675,
+      "lon": -34.8038585,
+      "source": "https://hoteisemjoaopessoa.com.br/hoteis/taua-resort-joao-pessoa/"
+    },
+    {
+      "id": 2,
+      "name": "Pousada Caminho das Praias JP",
+      "lat": -7.202464,
+      "lon": -34.832868,
+      "source": "https://www.ehotelsreviews.com/pousada-caminho-das-praias-jpx-9382982-en"
+    },
+    {
+      "id": 3,
+      "name": "Blue Sunset Home Service",
+      "lat": -7.146035,
+      "lon": -34.809695,
+      "source": "https://www.ehotelsreviews.com/blue-sunset-14195238-en"
+    },
+    {
+      "id": 4,
+      "name": "Hotel Green Sunset",
+      "lat": -7.1442,
+      "lon": -34.81243,
+      "source": "https://www.gujjutours.com/en/hotels/jo%C3%A3o-pessoa-239434/hotel-green-sunset-12791599"
+    },
+    {
+      "id": 5,
+      "name": "Rede Andrade Solmar Hotel",
+      "lat": -7.134942,
+      "lon": -34.820388,
+      "source": "https://www.ehotelsreviews.com/rede-andrade-solmar-266257-fr"
+    },
+    {
+      "id": 6,
+      "name": "ibis João Pessoa",
+      "lat": -7.1438858,
+      "lon": -34.8131067,
+      "source": "https://www.openstreetmap.org/"
+    },
+    {
+      "id": 7,
+      "name": "Littoral Hotel",
+      "lat": -7.1291297,
+      "lon": -34.8229527,
+      "source": "https://www.openstreetmap.org/"
+    }
+  ],
+  "note": "Pins indicate property locations, not vehicle entrances. Distances are straight-line comparisons. Use linked driving routes for road distance and access."
+}
